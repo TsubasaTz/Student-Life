@@ -90,6 +90,11 @@ public class activityManager {
         }
     }
 
+    public boolean hasActivities(LocalDate date) {
+        return date != null && activities.containsKey(date)
+                && !activities.get(date).isEmpty();
+    }
+
     // Edit an existing activity description.
     public void editActivity(LocalDateTime date, int index, String newDescription) {
 

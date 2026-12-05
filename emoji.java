@@ -71,3 +71,33 @@ public class emoji {
     }
    }
   }
+
+
+
+/*
+Can you please include 
+------------------------------------------------------------------
+private HashMap<LocalDate, String> savedEmojis = new HashMap<>();
+
+public void saveEmoji(LocalDate date, String selectedEmoji) {
+
+    if (selectedEmoji == null || selectedEmoji.isEmpty()) {
+        savedEmojis.remove(date);
+    } else {
+        savedEmojis.put(date, selectedEmoji);
+    }
+}
+
+public String getEmoji(LocalDate date) {
+    return savedEmojis.get(date);
+} 
+------------------------------------------------------------------
+you might have to import the following: 
+
+import java.time.LocalDate;
+import java.util.HashMap;
+import java.util.Map;
+import java.util.LinkedHashMap; 
+
+this is what helps connect emoji.java to calendar.java so that the emoji can be saved to a date. 
+*/
