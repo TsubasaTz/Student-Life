@@ -20,7 +20,7 @@ public class activityManager {
 
     // Formatting the time in 24 hour clock. 
     private static final DateTimeFormatter TIME_FORMAT =
-            DateTimeFormatter.ofPattern("HH:mm");
+            DateTimeFormatter.ofPattern("HH:MM");
 
     // One schedule activity with time and description and date.
     private static class ScheduledActivity {
@@ -216,7 +216,7 @@ public class activityManager {
     // Validates the date input from the student. 
     public static LocalDateTime readDate(Scanner scanner) {
 
-        System.out.print("Enter the date (yyyy-MM-dd): ");
+        System.out.print("Enter the date (YYYY-MM-DD): ");
 
         String dateInput = scanner.nextLine().trim();
 
@@ -224,7 +224,7 @@ public class activityManager {
             return LocalDate.parse(dateInput).atStartOfDay();
 
         } catch (DateTimeParseException e) {
-            System.out.println("Invalid date. Use yyyy-MM-dd.");
+            System.out.println("Invalid date. Use YYYY-MM-DD.");
             return null;
         }
     }
@@ -232,7 +232,7 @@ public class activityManager {
     // Validates the time input from the student.
     public static LocalTime readTime(Scanner scanner) {
 
-        System.out.print("Enter the time (HH:mm): ");
+        System.out.print("Enter the time (HH:MM): ");
 
         String timeInput = scanner.nextLine().trim();
 
@@ -240,7 +240,7 @@ public class activityManager {
             return LocalTime.parse(timeInput, TIME_FORMAT);
 
         } catch (DateTimeParseException e) {
-            System.out.println("Invalid time. Use HH:mm.");
+            System.out.println("Invalid time. Use HH:MM.");
             return null;
         }
     }
