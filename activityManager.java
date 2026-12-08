@@ -214,7 +214,7 @@ public class activityManager {
     }
 
     // Validates the date input from the student. 
-    private static LocalDateTime readDate(Scanner scanner) {
+    public static LocalDateTime readDate(Scanner scanner) {
 
         System.out.print("Enter the date (yyyy-MM-dd): ");
 
@@ -230,7 +230,7 @@ public class activityManager {
     }
 
     // Validates the time input from the student.
-    private static LocalTime readTime(Scanner scanner) {
+    public static LocalTime readTime(Scanner scanner) {
 
         System.out.print("Enter the time (HH:mm): ");
 
@@ -246,7 +246,7 @@ public class activityManager {
     }
 
     // Take an activity number and converts it into an ArrayList index.
-    private static Integer readIndex(Scanner scanner) {
+    public static Integer readIndex(Scanner scanner) {
 
         try {
             return Integer.parseInt(scanner.nextLine().trim()) - 1;
