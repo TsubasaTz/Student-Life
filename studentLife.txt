@@ -1,0 +1,20 @@
+Group Name: Purple Team 
+Members Name: Maggie Nguyen, Angel Macias, Laura De Leon 
+
+Member Contribution 
+--------------------
+Maggie Nguyen: 
+activityManager.java 
+calendar.java
+Creating Presentation Slides | Student Life_CS 1012.pptx
+--------------------
+Angel Macias: 
+emoji.java
+main.java 
+--------------------
+Laura De Leon: 
+Update Time Formatting in activityManager.java (Changed HH:mm to HH:MM)
+Worked on Presentation Slides | Student Life_CS 1012.pptx
+--------------------
+
+GITHUB: https://github.com/TsubasaTz/Student-Life 

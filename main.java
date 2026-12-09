@@ -1,3 +1,15 @@
+// When you compile and run the program, use these commands in the terminal: 
+// --------------------------------------------------------------------------
+// Windows: 
+// javac -encoding UTF-8 *.java - to compile
+// chcp 65001 - allows emojis (You might not need this)
+// java main - runs main
+// --------------------------------------------------------------------------
+// Mac:
+// javac -encoding UTF-8 *.java - to compile
+// java main - runs main
+// --------------------------------------------------------------------------
+
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.time.LocalTime;
